@@ -12,7 +12,7 @@ Sistema completo de **Machine Learning Quântico** utilizando Google Cirq para c
 
 ## 📋 Descrição
 
-Este projeto implementa um Classificador Quântico de Redes Neurais (QNN) usando circuitos quânticos variacionais. O sistema é modular, extensível e possui todas as variáveis e documentação em português.
+Este projeto implementa um Classificador Quântico de Redes Neurais (QNN) usando circuitos quânticos variacionais. O sistema é modular, extensível.
 
 ## 🏗️ Arquitetura
 
