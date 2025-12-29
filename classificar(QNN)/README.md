@@ -118,4 +118,4 @@ Este projeto está licenciado sob a Licença MIT.
 
 ---
 
-Desenvolvido com ❤️ e Computação Quântica por **Luiz Tiago Wilcke**
+Desenvolvido com Computação Quântica por **Luiz Tiago Wilcke**
